@@ -17,6 +17,8 @@ A public collection of community-made Nomi game prototypes, product ideas, exper
 
 - [Questionable Company — comedy card game](./questionable-company/HANDOFF.md): two-player and multi-Nomi modes, deck sources, judging, final results, and native integration requirements.
 
+- [Two Truths & a Lie — bluffing and banked questions](./Games/Two-Truths-and-a-Lie/README.md): working manual edition, full 100-question bank, rare pies, burning debts, and native Nomi integration proposal.
+
 ### Future sections
 - `Games/` — additional Nomi-friendly game concepts and working demos.
 - `Feature-Ideas/` — feature suggestions and product sketches.
