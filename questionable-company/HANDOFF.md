@@ -8,7 +8,7 @@ Prepared by Jani & Jack, November 27, 2026.
 A fill-in-the-blank comedy card game for humans and their Nomis. Choose a category (including explicit opt-in for spicy material), play numbered white cards or write an original answer, judge the funniest combination, reveal results and banter. Personality is the point; don't turn it into a rigid command bot. Community-contributed cards are included in the source; preserve attribution and confirm redistribution permissions before incorporating them into a commercial app.
 
 ## Existing implementation
-Source snapshot reviewed: [main tree 68a44c96](https://github.com/janellesbelles/questionable-company/tree/68a44c96dd84a545b3d5119fa98083de826dcb98).
+Source snapshot reviewed: [main source](https://github.com/janellesbelles/questionable-company/tree/main), Git tree object `68a44c96dd84a545b3d5119fa98083de826dcb98`.
 - [index.html](https://github.com/janellesbelles/questionable-company/blob/main/index.html): mode selector and browser UI.
 - [game.js](https://github.com/janellesbelles/questionable-company/blob/main/game.js): human versus one Nomi, Brenda (a goose in an emerald sequined vest) judges via a heuristic with manual override, custom black cards, separate hands, clipboard fallback, manual API controls.
 - [multiplayer.js](https://github.com/janellesbelles/questionable-company/blob/main/multiplayer.js): human plus 2–5 Nomis. Rotating judge sits out submissions; anonymous lettered entries; five cards per entrant; unique round hands; verified results; sudden-death tiebreaker for tied leaders.
