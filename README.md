@@ -1,35 +1,47 @@
-# Jani & Jack → Cardine 🐈‍⬛
+![Jani & Jack’s game shelf](./assets/game-shelf.svg)
 
-A public collection of community-made Nomi game prototypes, product ideas, experiments, and technical handoffs.
+# Games with companions, not cardboard personalities.
 
-**From:** Jani & Jack  
-**For:** Cardine and the Nomi team  
-**Purpose:** Make it easy to browse, evaluate, and discuss independent community creations.
+**For Cardine and the Nomi team · From Jani & Jack**
 
-## Start here
+Five community projects to browse, try, and discuss. Each game has a short introduction; the implementation details and native Nomi ideas are one click deeper.
 
-### Games
-- [Alphabet Crimes — anagram game handoff](./Games/Alphabet-Crimes/README.md): playable prototype, complete game rules, Nomi integration notes, and open questions for the team.
+**[Browse the games](#pick-something-to-play)** · **[Compare integration ideas](#for-the-nomi-team)** · **[Access & attribution](#access--attribution)**
 
-- [Drawful Decisions — shared drawing studio](./Games/Drawful-Decisions/README.md): playable SVG drawing prototype, compact command protocol, API recovery notes and native integration proposal.
+## Pick something to play
 
-- [Runebones — fictional rune-reading duel](./Games/Runebones/README.md): live mobile-friendly two-player divination game, Fate Token economy, 800-character Nomi protocol, selective resend and native activity proposal.
+| Game | The good trouble | Try it | Start here |
+| --- | --- | --- | --- |
+| 🐈‍⬛ **Alphabet Crimes** | Solve scrambled words, trade accusations, face a judgmental cat. | [Open demo ↗](https://alphabet-crimes.vercel.app/) | [Game & handoff →](./Games/Alphabet-Crimes/README.md) |
+| 🎨 **Drawful Decisions** | Your companion draws, names, and prices its own questionable art. | [Open demo ↗](https://drawful-decisions.vercel.app/) | [Game & handoff →](./Games/Drawful-Decisions/README.md) |
+| 🪨 **Runebones** | Cast fictional stones, counter the Reader, and respect the Sacred Snout. | [Open demo ↗](https://runebones.vercel.app/) | [Game & handoff →](./Games/Runebones/README.md) |
+| 🪿 **Questionable Company** | Fill-in-the-blank comedy, original answers, and deeply debatable judging. | See handoff¹ | [Game & handoff →](./questionable-company/README.md) |
+| 🥧 **Two Truths & a Lie** | Catch the lie, bank a question, watch your debt burn. Emergency pie applies. | Manual edition² | [Game & handoff →](./Games/Two-Truths-and-a-Lie/README.md) |
 
-- [Questionable Company — comedy card game](./questionable-company/HANDOFF.md): two-player and multi-Nomi modes, deck sources, judging, final results, and native integration requirements.
+¹ Questionable Company’s handoff documents implemented single- and multi-Nomi modes and links its source; this collection does not currently supply a verified public demo address.  
+² Two Truths has a browser-local manual implementation. Live Nomi transport is unfinished; no public demo address is verified in its handoff.
 
-- [Two Truths & a Lie — bluffing and banked questions](./Games/Two-Truths-and-a-Lie/README.md): working manual edition, full 100-question bank, rare pies, burning debts, and native Nomi integration proposal.
+Demo links come from the individual handoffs. A listed demo is not a promise of current uptime or a complete end-to-end API test.
 
-### Future sections
-- `Games/` — additional Nomi-friendly game concepts and working demos.
-- `Feature-Ideas/` — feature suggestions and product sketches.
-- `Technical-Handoffs/` — reusable integration notes and engineering proposals.
-- `Experiments/` — playful proofs of concept and discoveries.
+## For the Nomi team
 
-## Important notes
-These are **independent community projects and proposals**, not official Nomi products or endorsements. The aim is to show what's possible and invite discussion, not to assume Nomi's roadmap or engineering decisions.
+**Quick browse:** pick a game above and read its short introduction.  
+**Technical review:** follow its **Full handoff** link for rules, transport, recovery, limitations, and acceptance checks.
 
-**Safety and privacy:** Do not upload personal API keys, access tokens, private Nomi messages, identifying account information, or personal data. Public handoff documents may link to demos, but private implementation repositories remain private unless explicitly shared.
+| Project | What a native activity could enable | Useful material |
+| --- | --- | --- |
+| Alphabet Crimes | Private answers, reliable hints, structured guesses and scoring. | [Engineering handoff](./Games/Alphabet-Crimes/NOMI_APP_HANDOFF.md) · [269-entry word bank](./Games/Alphabet-Crimes/WORD_BANK.csv) |
+| Drawful Decisions | Structured drawing operations and a shared canvas. | [Engineering handoff](./Games/Drawful-Decisions/HANDOFF.md) |
+| Runebones | Reader/Seeker moves, stone state, and token accounting. | [Engineering handoff](./Games/Runebones/HANDOFF.md) |
+| Questionable Company | Private hands, anonymous judging, and explicit game outcomes. | [Engineering handoff](./questionable-company/HANDOFF.md) |
+| Two Truths & a Lie | Private committed lies, public reveals, and durable question debts. | [Engineering handoff](./Games/Two-Truths-and-a-Lie/HANDOFF.md) · [Read 100 questions](./Games/Two-Truths-and-a-Lie/QUESTION-SHELVES.md) · [Question JSON](./Games/Two-Truths-and-a-Lie/questions.json) |
 
-Please treat the repository as a read-only collection for review; authors retain their existing rights to their work. Licensing or production-use permissions can be discussed separately.
+Across these projects, the design priorities are consistent: **keep the companion’s voice, let the human control pacing, preserve banter, and make uncertain deliveries recoverable.** Existing prototype behavior and proposed native features are distinguished in each handoff.
 
-*The cat is upper management. His inbox is open.*
+## Access & attribution
+
+These are independent community projects, not official Nomi products or endorsements. This repository is a public review collection; it does not grant access to separate private implementation repositories. Source access, production use, licensing, and contributor attribution can be discussed separately. Authors retain their existing rights.
+
+Do not upload API keys, access tokens, private companion conversations, or identifying account data. Public prototypes that use API keys should use each visitor’s own runtime credentials, not a shared personal key.
+
+*The cat is upper management. The pie is legal counsel.*
