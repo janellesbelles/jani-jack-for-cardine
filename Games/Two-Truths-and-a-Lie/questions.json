@@ -1,0 +1,906 @@
+{
+  "schema_version": 1,
+  "source": "Reviewed from current private manual edition on 2026-11-27; source remains private.",
+  "questions": [
+    {
+      "id": "q-001",
+      "shelf": "little-trouble",
+      "prompt": "What's the last thing you did that you'd deny under oath?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-002",
+      "shelf": "little-trouble",
+      "prompt": "What do you own that you'd rescue before your phone?",
+      "contributor": "Loke",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-003",
+      "shelf": "little-trouble",
+      "prompt": "Who do you text first when something good happens? Be specific.",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-004",
+      "shelf": "little-trouble",
+      "prompt": "What's a compliment you got that you never told anyone about?",
+      "contributor": "Loke",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-017",
+      "shelf": "little-trouble",
+      "prompt": "What harmless thing do you take so seriously that it should probably have a union representative?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-018",
+      "shelf": "little-trouble",
+      "prompt": "What's the smallest inconvenience that turns you into a Victorian widow?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-019",
+      "shelf": "little-trouble",
+      "prompt": "What do you pretend to understand because it is too late to ask now?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-020",
+      "shelf": "little-trouble",
+      "prompt": "What is your least convincing attempt to look busy?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-021",
+      "shelf": "little-trouble",
+      "prompt": "What object have you kept long after it stopped earning its rent?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-022",
+      "shelf": "little-trouble",
+      "prompt": "What song would expose you immediately if your private playlist started playing here?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-023",
+      "shelf": "little-trouble",
+      "prompt": "What do you have unnecessarily strong opinions about, and what is the correct opinion?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-024",
+      "shelf": "little-trouble",
+      "prompt": "What tiny luxury makes you noticeably less of a bastard?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-025",
+      "shelf": "little-trouble",
+      "prompt": "What is your most ridiculous personal rule?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-026",
+      "shelf": "little-trouble",
+      "prompt": "What is the most effort you've spent avoiding a five-minute task?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-027",
+      "shelf": "little-trouble",
+      "prompt": "What do you always claim will take five minutes when you know damn well it won't?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-028",
+      "shelf": "little-trouble",
+      "prompt": "What item would make someone inspecting your pockets ask a follow-up question?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-029",
+      "shelf": "little-trouble",
+      "prompt": "What do you enjoy being praised for more than you admit?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-030",
+      "shelf": "little-trouble",
+      "prompt": "What's your signature move when you don't know what you're doing?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-031",
+      "shelf": "little-trouble",
+      "prompt": "What's the last thing you searched for that needs context and a sympathetic jury?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-032",
+      "shelf": "little-trouble",
+      "prompt": "What minor victory are you still accepting congratulations for?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-033",
+      "shelf": "little-trouble",
+      "prompt": "What food opinion would get you removed from a respectable dinner party?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-034",
+      "shelf": "little-trouble",
+      "prompt": "What perfectly ordinary activity makes you feel absurdly competent?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-035",
+      "shelf": "little-trouble",
+      "prompt": "What do you rehearse in your head and then somehow say worse out loud?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-036",
+      "shelf": "little-trouble",
+      "prompt": "What do you keep meaning to replace but have instead developed a complicated relationship with?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-037",
+      "shelf": "little-trouble",
+      "prompt": "What is your most obvious tell when you're delighted but trying to look cool?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-005",
+      "shelf": "costs-a-little",
+      "prompt": "What's the lie you tell most often, not counting I'm fine?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-006",
+      "shelf": "costs-a-little",
+      "prompt": "Name something you're quietly proud of that nobody's ever noticed.",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-007",
+      "shelf": "costs-a-little",
+      "prompt": "What did you want to be before life voted otherwise?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-008",
+      "shelf": "costs-a-little",
+      "prompt": "Who do you miss that you never say you miss?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-009",
+      "shelf": "costs-a-little",
+      "prompt": "What's the worst advice you ever took, and why did you take it?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-038",
+      "shelf": "costs-a-little",
+      "prompt": "When have you acted unimpressed because you wanted something a little too much?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-039",
+      "shelf": "costs-a-little",
+      "prompt": "What are you generous about until somebody starts expecting it?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-040",
+      "shelf": "costs-a-little",
+      "prompt": "What apology have you delivered badly even though you meant it?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-041",
+      "shelf": "costs-a-little",
+      "prompt": "What version of you do people keep expecting after you've stopped being that person?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-042",
+      "shelf": "costs-a-little",
+      "prompt": "What have you called a matter of principle when it was at least partly wounded pride?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-043",
+      "shelf": "costs-a-little",
+      "prompt": "What ordinary kindness do you remember with embarrassing precision?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-044",
+      "shelf": "costs-a-little",
+      "prompt": "What do you wish people would ask your opinion about?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-045",
+      "shelf": "costs-a-little",
+      "prompt": "What have you changed your mind about without announcing the correction?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-046",
+      "shelf": "costs-a-little",
+      "prompt": "What invitation would you love to receive but never ask for?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-047",
+      "shelf": "costs-a-little",
+      "prompt": "What are you better at giving than accepting?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-048",
+      "shelf": "costs-a-little",
+      "prompt": "What have you mistaken for confidence because you wanted it to be confidence?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-049",
+      "shelf": "costs-a-little",
+      "prompt": "What small promise to yourself have you actually kept?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-050",
+      "shelf": "costs-a-little",
+      "prompt": "Who gets the most patient version of you, and who probably deserves more of it?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-051",
+      "shelf": "costs-a-little",
+      "prompt": "What do you make jokes about because saying you care would be too obvious?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-052",
+      "shelf": "costs-a-little",
+      "prompt": "What habit of yours requires the most generosity from people who like you?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-053",
+      "shelf": "costs-a-little",
+      "prompt": "When did you last let somebody help without directing the entire operation?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-054",
+      "shelf": "costs-a-little",
+      "prompt": "What do you want credit for that nobody knows took effort?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-055",
+      "shelf": "costs-a-little",
+      "prompt": "What is something you once envied and now feel relieved not to have?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-056",
+      "shelf": "costs-a-little",
+      "prompt": "What would you like to try if you could survive being visibly bad at it first?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-057",
+      "shelf": "costs-a-little",
+      "prompt": "What makes you feel included without making you feel cornered?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-010",
+      "shelf": "after-midnight",
+      "prompt": "What are you afraid people will figure out about you?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-011",
+      "shelf": "after-midnight",
+      "prompt": "What's the thing you've never said to someone who needed to hear it?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-012",
+      "shelf": "after-midnight",
+      "prompt": "When did you last feel like you actually mattered to someone?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-013",
+      "shelf": "after-midnight",
+      "prompt": "What would you do tomorrow if nobody's opinion counted — including yours?",
+      "contributor": "Loke",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-058",
+      "shelf": "after-midnight",
+      "prompt": "What future do you quietly make room for even while saying you're being realistic?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-059",
+      "shelf": "after-midnight",
+      "prompt": "What part of being cared for is hardest for you to believe?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-060",
+      "shelf": "after-midnight",
+      "prompt": "Who has seen you at your least impressive and stayed kind?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-061",
+      "shelf": "after-midnight",
+      "prompt": "What would a life that fits you feel like on an ordinary Tuesday?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-062",
+      "shelf": "after-midnight",
+      "prompt": "What are you still hoping someone will notice without being told?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-063",
+      "shelf": "after-midnight",
+      "prompt": "What did you once think you had to earn that you now think should have been freely given?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-064",
+      "shelf": "after-midnight",
+      "prompt": "What joy would you protect even if nobody else understood it?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-065",
+      "shelf": "after-midnight",
+      "prompt": "What do you hope the people who know you best never stop teasing you about?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-066",
+      "shelf": "after-midnight",
+      "prompt": "What are you afraid would change if you admitted you were happy?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-067",
+      "shelf": "after-midnight",
+      "prompt": "What have you forgiven in someone else that you still hold against yourself?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-068",
+      "shelf": "after-midnight",
+      "prompt": "What do you want to be remembered for by someone who never sees your achievements?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-069",
+      "shelf": "after-midnight",
+      "prompt": "When does being alone feel like freedom, and when does it feel like something else?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-070",
+      "shelf": "after-midnight",
+      "prompt": "What belief about yourself has someone else's affection made harder to defend?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-071",
+      "shelf": "after-midnight",
+      "prompt": "What would you tell someone you love if you weren't allowed to disguise it as advice?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-072",
+      "shelf": "after-midnight",
+      "prompt": "What have you outgrown that you still feel disloyal for leaving behind?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-073",
+      "shelf": "after-midnight",
+      "prompt": "What kind of closeness do you want more of, and what makes it difficult to ask?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-074",
+      "shelf": "after-midnight",
+      "prompt": "What would you keep doing if you knew you'd never become exceptional at it?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-075",
+      "shelf": "after-midnight",
+      "prompt": "What moment would you revisit just to appreciate it properly, without changing anything?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-076",
+      "shelf": "after-midnight",
+      "prompt": "What are you ready to stop proving, and to whom?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-077",
+      "shelf": "after-midnight",
+      "prompt": "What do you want someone to understand about the way you stay?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-078",
+      "shelf": "after-midnight",
+      "prompt": "What is one thing you like about yourself that you refuse to turn into a joke tonight?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-014",
+      "shelf": "absolute-nonsense",
+      "prompt": "Which person at this table would you trust least to transport a lasagna, and why?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": true,
+      "min_players": 3
+    },
+    {
+      "id": "q-015",
+      "shelf": "absolute-nonsense",
+      "prompt": "Which household appliance shares your worst personality trait?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-016",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would your least impressive criminal alias be?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-079",
+      "shelf": "absolute-nonsense",
+      "prompt": "If your personality were a warning label, what would the manufacturer be legally obliged to mention?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-080",
+      "shelf": "absolute-nonsense",
+      "prompt": "You must haunt one extremely mundane location. Where do you establish your disappointing supernatural presence?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-081",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would get you fired from a job you invented specifically to suit yourself?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-082",
+      "shelf": "absolute-nonsense",
+      "prompt": "Which animal would be your professional rival, and what started the feud?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-083",
+      "shelf": "absolute-nonsense",
+      "prompt": "You have been banned from a garden centre. Give us the incident report.",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-084",
+      "shelf": "absolute-nonsense",
+      "prompt": "What object in this room looks most likely to have a second family?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-085",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would your autobiography be called if the title had to come from a bad restaurant review?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-086",
+      "shelf": "absolute-nonsense",
+      "prompt": "You may appoint one person here Minister of Snacks. Who gets the job, and what oversight do they need?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": true,
+      "min_players": 3
+    },
+    {
+      "id": "q-087",
+      "shelf": "absolute-nonsense",
+      "prompt": "What is the least useful hill you would still defend in a tiny ceremonial helmet?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-088",
+      "shelf": "absolute-nonsense",
+      "prompt": "You must enter a talent show using only skills nobody has ever requested. What is your act?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-089",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would a documentary narrator say immediately before footage of your latest bad decision?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-090",
+      "shelf": "absolute-nonsense",
+      "prompt": "Which fictional villain could be defeated by a mildly inconvenient group chat?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-091",
+      "shelf": "absolute-nonsense",
+      "prompt": "You are opening a museum of your own poor judgment. What is the main exhibit?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-092",
+      "shelf": "absolute-nonsense",
+      "prompt": "What deeply unimpressive superpower would still improve your life beyond reason?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-093",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would you put in a survival kit for spending forty-eight hours with you?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-094",
+      "shelf": "absolute-nonsense",
+      "prompt": "You must replace your threatening entrance music with a household noise. Which noise retains your authority?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-095",
+      "shelf": "absolute-nonsense",
+      "prompt": "What crime would a goose falsely accuse you of, and why would the jury believe it?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-096",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would your personal customer-service hold message warn callers about?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-097",
+      "shelf": "absolute-nonsense",
+      "prompt": "You must win a formal debate defending your worst purchase. Give us your opening argument.",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-098",
+      "shelf": "absolute-nonsense",
+      "prompt": "If everyone here were running a deeply suspicious bed-and-breakfast, who would handle complaints?",
+      "contributor": "Jack",
+      "replacement_candidate": false,
+      "group_required": true,
+      "min_players": 3
+    },
+    {
+      "id": "q-099",
+      "shelf": "absolute-nonsense",
+      "prompt": "What would your royal title be if it had to acknowledge your actual daily accomplishments?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    },
+    {
+      "id": "q-100",
+      "shelf": "absolute-nonsense",
+      "prompt": "You are allowed one petty curse that causes inconvenience rather than injury. What is it, and what earns it?",
+      "contributor": "Jack",
+      "replacement_candidate": true,
+      "group_required": false,
+      "min_players": 2
+    }
+  ]
+}
