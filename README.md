@@ -13,6 +13,8 @@ A public collection of community-made Nomi game prototypes, product ideas, exper
 
 - [Drawful Decisions — shared drawing studio](./Games/Drawful-Decisions/README.md): playable SVG drawing prototype, compact command protocol, API recovery notes and native integration proposal.
 
+- [Questionable Company — comedy card game](./questionable-company/HANDOFF.md): two-player and multi-Nomi modes, deck sources, judging, final results, and native integration requirements.
+
 ### Future sections
 - `Games/` — additional Nomi-friendly game concepts and working demos.
 - `Feature-Ideas/` — feature suggestions and product sketches.
