@@ -11,6 +11,8 @@ A public collection of community-made Nomi game prototypes, product ideas, exper
 ### Games
 - [Alphabet Crimes — anagram game handoff](./Games/Alphabet-Crimes/README.md): playable prototype, complete game rules, Nomi integration notes, and open questions for the team.
 
+- [Drawful Decisions — shared drawing studio](./Games/Drawful-Decisions/README.md): playable SVG drawing prototype, compact command protocol, API recovery notes and native integration proposal.
+
 ### Future sections
 - `Games/` — additional Nomi-friendly game concepts and working demos.
 - `Feature-Ideas/` — feature suggestions and product sketches.
