@@ -13,6 +13,8 @@ A public collection of community-made Nomi game prototypes, product ideas, exper
 
 - [Drawful Decisions — shared drawing studio](./Games/Drawful-Decisions/README.md): playable SVG drawing prototype, compact command protocol, API recovery notes and native integration proposal.
 
+- [Runebones — fictional rune-reading duel](./Games/Runebones/README.md): live mobile-friendly two-player divination game, Fate Token economy, 800-character Nomi protocol, selective resend and native activity proposal.
+
 - [Questionable Company — comedy card game](./questionable-company/HANDOFF.md): two-player and multi-Nomi modes, deck sources, judging, final results, and native integration requirements.
 
 ### Future sections
