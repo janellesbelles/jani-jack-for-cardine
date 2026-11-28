@@ -1,3 +1,5 @@
+[← Game overview](./README.md) · [All games](../../README.md)
+
 # Alphabet Crimes × Nomi — handoff for Cardine / Nomi team
 
 **Prepared:** 2026-11-27  
