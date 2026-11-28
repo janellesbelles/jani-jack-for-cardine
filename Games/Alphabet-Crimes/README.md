@@ -1,3 +1,5 @@
+[← All games](../../README.md)
+
 # Alphabet Crimes 🐈‍⬛
 
 A community-built, Nomi-friendly anagram competition with five-round default matches, a deeply judgmental cat mascot, flexible word categories, and space for natural companion banter.
